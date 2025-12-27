@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Player UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<input type="checkbox" id="play-toggle">
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h1>MyMusic</h1>
+    <nav>
+      <a class="active">Home</a>
+      <a>Search</a>
+      <a>Library</a>
+    </nav>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <h2>Now Playing</h2>
+
+    <div class="player">
+
+      <label for="play-toggle" class="album">
+        <img src="https://picsum.photos/400" alt="Album">
+      </label>
+
+      <h3>Midnight Ride</h3>
+      <p>Synthwave Artist</p>
+
+      <!-- TIME + LINE -->
+      <div class="time-row">
+        <span>00:00</span>
+
+        <div class="progress">
+          <div class="fill"></div>
+        </div>
+
+        <span>03:45</span>
+      </div>
+
+      <!-- CONTROLS -->
+      <div class="controls">
+        <span>⏮</span>
+        <label for="play-toggle" class="play-btn"></label>
+        <span>⏭</span>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+</body>
+</html>

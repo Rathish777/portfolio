@@ -1,0 +1,162 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #121212, #000);
+  color: #fff;
+}
+
+/* HIDE CHECKBOX */
+#play-toggle {
+  display: none;
+}
+
+/* APP */
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  background: #0f0f0f;
+  padding: 25px;
+}
+
+.sidebar h1 {
+  color: #1db954;
+  margin-bottom: 30px;
+}
+
+.sidebar nav a {
+  display: block;
+  color: #aaa;
+  margin-bottom: 18px;
+  text-decoration: none;
+}
+
+.sidebar nav a.active,
+.sidebar nav a:hover {
+  color: #fff;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* PLAYER */
+.player {
+  width: 360px;
+  background: #141414;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.9);
+}
+
+/* ALBUM */
+.album img {
+  width: 100%;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.4s ease;
+}
+
+.player h3 {
+  margin-top: 15px;
+}
+
+.player p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* TIME + PROGRESS LINE */
+.time-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  margin-top: 20px;
+}
+
+.progress {
+  flex: 1;
+  height: 6px;
+  background: #333;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.fill {
+  width: 0%;
+  height: 100%;
+  background: #1db954;
+}
+
+/* CONTROLS */
+.controls {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  align-items: center;
+}
+
+.controls span {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* PLAY BUTTON */
+.play-btn {
+  width: 60px;
+  height: 60px;
+  background: #1db954;
+  border-radius: 50%;
+  position: relative;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(29,185,84,0.6);
+}
+
+.play-btn::before {
+  content: "▶";
+  color: #000;
+  font-size: 22px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-45%, -50%);
+}
+
+/* PLAY STATE */
+#play-toggle:checked ~ .app .album img {
+  transform: scale(1.05);
+}
+
+#play-toggle:checked ~ .app .fill {
+  animation: progress 225s linear infinite;
+}
+
+#play-toggle:checked ~ .app .play-btn::before {
+  content: "❚❚";
+  transform: translate(-50%, -50%);
+}
+
+/* SONG LENGTH (3:45) */
+@keyframes progress {
+  from { width: 0%; }
+  to { width: 100%; }
+}
