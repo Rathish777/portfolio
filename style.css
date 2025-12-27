@@ -1,0 +1,113 @@
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Body */
+body {
+    line-height: 1.7;
+    background-color: #ffffff;
+    color: #2d2d2d;
+}
+
+/* Header */
+.header {
+    background-color: #1f2937;
+    color: #ffffff;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    column-gap: 24px;
+    background-color: #111827;
+    padding: 12px 10px;
+}
+
+.navbar a {
+    color: #f8fafc;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.navbar a:hover {
+    color: #60a5fa;
+}
+
+/* Sections */
+.section {
+    padding: 45px 20px;
+    max-width: 980px;
+    margin: auto;
+}
+
+.section h2 {
+    margin-bottom: 18px;
+    color: #111827;
+}
+
+/* Light background */
+.bg {
+    background-color: #f8fafc;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.skills span {
+    background-color: #111827;
+    color: #ffffff;
+    padding: 7px 16px;
+    border-radius: 18px;
+    font-size: 13.5px;
+}
+
+/* Projects grid */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+}
+
+/* Project card */
+.card {
+    background-color: #ffffff;
+    padding: 22px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover effect */
+.card:hover {
+    background-color: #e0f2fe;   /* light blue */
+    transform: translateY(-5px);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 16px;
+    background-color: #111827;
+    color: #e5e7eb;
+    font-size: 14px;
+}
+
+/* Mobile view */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        row-gap: 10px;
+    }
+}
